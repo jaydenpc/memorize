@@ -2,7 +2,7 @@
 //  ContentView.swift
 //  Memorize
 //
-//  Created by Jayden Cruz on 5/21/25.
+//  Created by Jayden Cruz on 5/21/25
 //
 
 import SwiftUI
